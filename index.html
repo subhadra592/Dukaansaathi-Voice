@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dukaansaathi Voice</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="topbar">
+      <div class="brand"><div class="logo">DS</div><div><h1>Dukaansaathi</h1><p>Your shop. Your voice.</p></div></div>
+      <span class="badge">VOICE-FIRST ASSISTANT</span>
+    </header>
+
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">SMART SHOP MANAGEMENT</p>
+        <h2>Manage your shop<br/><span>by speaking.</span></h2>
+        <p class="intro">Update stock and check inventory using simple voice commands—no complicated forms.</p>
+      </div>
+      <div class="voice-panel">
+        <label for="language">Voice language</label>
+        <select id="language"><option value="en-IN">English (India)</option><option value="hi-IN">Hindi (India)</option></select>
+        <button id="micButton" class="mic" aria-label="Start voice input"><span class="mic-icon">🎙️</span><span id="micLabel">Tap to speak</span></button>
+        <p id="status" class="status">Ready when you are</p>
+        <p class="hint">Try: “Add 10 Maggi” · “Remove 2 oil” · “How much rice is left?”</p>
+      </div>
+    </section>
+
+    <section class="transcript-card">
+      <div class="section-head"><h3>What I heard</h3><span class="live-dot"></span></div>
+      <p id="transcript" class="transcript">Your voice command will appear here.</p>
+      <div id="message" class="message">Your inventory is ready.</div>
+    </section>
+
+    <section class="inventory">
+      <div class="section-head"><div><p class="eyebrow">YOUR STORE</p><h3>Inventory overview</h3></div><span id="itemCount" class="count"></span></div>
+      <div class="table-wrap"><table><thead><tr><th>Product</th><th>Stock</th><th>Status</th></tr></thead><tbody id="inventoryBody"></tbody></table></div>
+      <div class="footer-actions"><button id="resetButton" class="reset">Reset demo inventory</button><span>Demo data is saved on this device.</span></div>
+    </section>
+
+    <footer><span>Built for Bharat 🇮🇳</span><span>Voice makes everyday work simpler.</span></footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
